@@ -16,9 +16,9 @@ This project trains a YOLO11n object detector to find marine animals in underwat
 | `brackish-yolo-baseline.ipynb` | Notebook 1: frame extraction, label fixes, YOLO11n training and evaluation (GPU) |
 | `brackish-condition-mining.ipynb` | Notebook 2: condition features, k-means clustering, PCA, per-cluster evaluation, object-level miss analysis, decision tree (CPU) |
 | `best.pt` | Trained YOLO11n weights (best validation checkpoint) |
-| `CIS_430_Final_Project.pdf` | Final report |
+| `CIS 430 Final Project.pdf` | Final report |
 | `demo_detections.mp4` | Demo video: detections on the test clip with the most misses, labeled with each frame's cluster and haze value |
-| `figs/` | Figures made by Notebook 2: `pca_clusters.png`, `cluster_examples.png`, `miss_tree.png`, `miss_examples.png` |
+| `*.png` | Figures made by Notebook 2: `pca_clusters.png`, `cluster_examples.png`, `miss_tree.png`, `miss_examples.png` |
 
 ## Dataset
 
